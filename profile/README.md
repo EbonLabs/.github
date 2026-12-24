@@ -23,7 +23,7 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <img src="art/kerric.svg" width="96" alt="Kerric icon">
 <h3>Kerric</h3>
 <p>The everyday one. Tells you what's stopping a drive from ejecting, and formats it for your TV, car or console.</p>
-<p>It'll also check the stick you bought is actually genuine, and make a boot drive for a single system, like Rufus does but friendlier.</p>
+<p>It'll also check the stick you bought is actually genuine, and turn it into a boot drive when you just need the one system.</p>
 <p>🌱 <b>Early days, no download yet</b></p>
 </td>
 </tr>
