@@ -54,6 +54,12 @@ It's still a beta, so if something breaks or looks odd, [let me know](https://gi
 
 Kerric isn't ready yet, but you can [click about in a pretend one](https://ebonlabs.github.io/kerric/) while you wait.
 
+### ☕ Fancy buying me a coffee?
+
+If something here saved you an afternoon, you can chip in on Ko-fi. It's completely optional, and it helps me keep building these.
+
+[![Support Ebon Labs on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G3N62D7ZDZ)
+
 <details>
 <summary><b>What does Kerric mean?</b></summary>
 <br>
