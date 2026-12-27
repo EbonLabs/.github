@@ -19,7 +19,7 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <p>Pretty much every operating system you might need, on one USB drive. Pick what you want, plug it in, done.</p>
 <p>There's network boot in there too, so you can install Windows or Linux on a PC without a USB drive at all. Handy for homelabs, businesses and schools.</p>
 <p>🚀 <b>Beta out now for the Mac, free while in beta</b></p>
-<p><a href="https://ebonlabs.github.io/ELR-Nightboot/"><b>Have a look and download it</b></a></p>
+<p><a href="https://ebonlabs.github.io/nightboot/"><b>Have a look and download it</b></a></p>
 </td>
 <td width="50%" align="center" valign="top">
 <br>
@@ -47,9 +47,9 @@ Ebon Labs isn't officially connected to either of them, I'm just a fan.
 
 ### 👀 Can I try them?
 
-Nightboot, yes! [Grab it here](https://ebonlabs.github.io/ELR-Nightboot/). You need a Mac with macOS 14 or later, and after that it keeps itself up to date. macOS will grumble the first time you open it, but the page shows you how to get past that.
+Nightboot, yes! [Grab it here](https://ebonlabs.github.io/nightboot/). You need a Mac with macOS 14 or later, and after that it keeps itself up to date. macOS will grumble the first time you open it, but the page shows you how to get past that.
 
-It's still a beta, so if something breaks or looks odd, [let me know](https://github.com/EbonLabs/ELR-Nightboot/issues). It really does help.
+It's still a beta, so if something breaks or looks odd, [let me know](https://github.com/EbonLabs/nightboot/issues). It really does help.
 
 Kerric isn't ready yet, but it'll turn up here when it is.
 
