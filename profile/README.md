@@ -4,7 +4,7 @@
 
 ### 👋 Hey, I'm Haz
 
-Ebon Labs is where I make small tools for the annoying computer jobs, mostly USB drives and getting machines to start up.
+Ebon Labs is where I make small tools for the annoying computer jobs, mostly USB drives and getting machines to start up, with full Macs next.
 
 It began because a lot of the good tools for this never made it to the Mac, and the ones that did aren't exactly friendly. So I'm building my own. I like to think they're fairly simple to use, even if you've never done any of this before.
 
@@ -34,6 +34,21 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <p><a href="https://ebonlabs.github.io/kerric/"><b>Have a play with a pretend one</b></a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<br>
+<img src="art/torbin.svg" width="96" alt="Torbin icon">
+<h3>Torbin</h3>
+<p>Where did all your space go? An honest cleaner for your Mac.</p>
+<p>📊 <b>See what's big,</b> and bin what you don't want.</p>
+<p>🧹 <b>Tidy a folder.</b> Yes, that one.</p>
+<p>📦 <b>Find leftovers</b> from apps you've deleted.</p>
+<p>↩️ <b>Change your mind.</b> It all goes to the Trash first, so you can put it back.</p>
+<p>🔭 <b>Planned for the future:</b> duplicates, uninstalling apps, and a map of your whole disk.</p>
+<p>✏️ <b>Still on the drawing board, no download yet</b></p>
+<p><a href="https://ebonlabs.github.io/torbin/"><b>Have a play with a pretend one</b></a></p>
+</td>
+</tr>
 </table>
 
 They're separate apps, but they're meant to look and feel like a family.
@@ -52,7 +67,7 @@ Nightboot, yes! [Grab it here](https://ebonlabs.github.io/nightboot/). You need 
 
 It's still a beta, so if something breaks or looks odd, [let me know](https://github.com/EbonLabs/nightboot/issues). It really does help.
 
-Kerric isn't ready yet, but you can [click about in a pretend one](https://ebonlabs.github.io/kerric/) while you wait.
+Kerric and Torbin aren't ready yet, but you can click about in a [pretend Kerric](https://ebonlabs.github.io/kerric/) and a [pretend Torbin](https://ebonlabs.github.io/torbin/) while you wait.
 
 ### ☕ Fancy buying me a coffee?
 
