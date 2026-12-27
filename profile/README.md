@@ -31,6 +31,7 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <p>🪄 <b>Make it normal again</b> when an installer has left it looking tiny or broken.</p>
 <p>⏏️ <b>Eject it,</b> and see which app is in the way.</p>
 <p>🌱 <b>Early days, no download yet</b></p>
+<p><a href="https://ebonlabs.github.io/kerric/"><b>Have a play with a pretend one</b></a></p>
 </td>
 </tr>
 </table>
@@ -51,7 +52,7 @@ Nightboot, yes! [Grab it here](https://ebonlabs.github.io/nightboot/). You need 
 
 It's still a beta, so if something breaks or looks odd, [let me know](https://github.com/EbonLabs/nightboot/issues). It really does help.
 
-Kerric isn't ready yet, but it'll turn up here when it is.
+Kerric isn't ready yet, but you can [click about in a pretend one](https://ebonlabs.github.io/kerric/) while you wait.
 
 <details>
 <summary><b>What does Kerric mean?</b></summary>
