@@ -15,7 +15,7 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <img src="art/nightboot.svg" width="96" alt="Nightboot icon">
 <h3>Nightboot</h3>
 <p>Pretty much every operating system you might need, on one USB drive. Pick what you want, plug it in, done.</p>
-<p>There's network boot in there too, for homelabs, businesses and schools.</p>
+<p>There's network boot in there too, so you can install Windows or Linux on a PC without a USB drive at all. Handy for homelabs, businesses and schools.</p>
 <p>🧪 <b>Private beta on the Mac</b></p>
 </td>
 <td width="50%" align="center" valign="top">
