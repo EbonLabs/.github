@@ -1,4 +1,6 @@
-<p align="center"><img src="art/banner.svg" width="100%" alt="Ebon Labs, small tools for the annoying computer jobs"></p>
+<p align="center"><a href="https://ebonlabs.github.io/"><img src="art/banner.svg" width="100%" alt="Ebon Labs. Small tools for the annoying computer jobs"></a></p>
+
+<p align="center"><a href="https://ebonlabs.github.io/"><b>Visit the website</b></a> and see if you can plug a USB stick in the right way round first time.</p>
 
 ### 👋 Hey, I'm Haz
 
@@ -23,8 +25,11 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <br>
 <img src="art/kerric.svg" width="96" alt="Kerric icon">
 <h3>Kerric</h3>
-<p>The everyday one. Tells you what's stopping a drive from ejecting, and formats it for your TV, car or console.</p>
-<p>It'll also check the stick you bought is actually genuine, and turn it into a boot drive when you just need the one system.</p>
+<p>The everyday one. A simple helper for whatever your USB stick needs next.</p>
+<p>💿 <b>Write an image:</b> Windows, Linux, a Raspberry Pi card or whatever you've downloaded, all read back to check.</p>
+<p>📺 <b>Get it ready</b> for your TV, car, console or another computer.</p>
+<p>🪄 <b>Make it normal again</b> when an installer has left it looking tiny or broken.</p>
+<p>⏏️ <b>Eject it,</b> and see which app is in the way.</p>
 <p>🌱 <b>Early days, no download yet</b></p>
 </td>
 </tr>
