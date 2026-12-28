@@ -63,11 +63,11 @@ Ebon Labs isn't officially connected to either of them, I'm just a fan.
 
 ### 👀 Can I try them?
 
-Nightboot, yes! [Grab it here](https://ebonlabs.github.io/nightboot/). You need a Mac with macOS 14 or later, and after that it keeps itself up to date. macOS will grumble the first time you open it, but the page shows you how to get past that.
+Nightboot and Kerric, yes! Grab [Nightboot here](https://ebonlabs.github.io/nightboot/) and [Kerric here](https://ebonlabs.github.io/kerric/). You need a Mac with macOS 14 or later, and after that they keep themselves up to date. macOS will grumble the first time you open them, but their pages show you how to get past that.
 
-It's still a beta, so if something breaks or looks odd, [let me know](https://github.com/EbonLabs/nightboot/issues). It really does help.
+They're both still in beta, so if something breaks or looks odd, let me know about [Nightboot](https://github.com/EbonLabs/nightboot/issues) or [Kerric](https://github.com/EbonLabs/kerric/issues). It really does help.
 
-Kerric and Torbin aren't ready yet, but you can click about in a [pretend Kerric](https://ebonlabs.github.io/kerric/) and a [pretend Torbin](https://ebonlabs.github.io/torbin/) while you wait.
+Torbin isn't ready yet, but you can click about in a [pretend one](https://ebonlabs.github.io/torbin/) while you wait.
 
 ### ☕ Fancy buying me a coffee?
 
