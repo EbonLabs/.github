@@ -4,7 +4,7 @@
 
 ### 👋 Hey, I'm Haz
 
-Ebon Labs is where I make small tools for the annoying computer jobs, mostly USB drives and getting machines to start up, with full Macs next.
+Ebon Labs is where I make small tools for the annoying computer jobs, mostly USB drives and getting machines to start up, and now clearing out full Macs too.
 
 It began because a lot of the good tools for this never made it to the Mac, and the ones that did aren't exactly friendly. So I'm building my own. I like to think they're fairly simple to use, even if you've never done any of this before.
 
@@ -45,8 +45,8 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <p>📦 <b>Find leftovers</b> from apps you've deleted.</p>
 <p>↩️ <b>Change your mind.</b> It all goes to the Trash first, so you can put it back.</p>
 <p>🔭 <b>Planned for the future:</b> duplicates, uninstalling apps, and a map of your whole disk.</p>
-<p>🛠️ <b>The first beta is nearly ready</b></p>
-<p><a href="https://ebonlabs.github.io/torbin/"><b>Have a play with a pretend one</b></a></p>
+<p>🚀 <b>Beta out now for the Mac, free while in beta</b></p>
+<p><a href="https://ebonlabs.github.io/torbin/"><b>Have a look and download it</b></a></p>
 </td>
 </tr>
 </table>
@@ -63,11 +63,9 @@ Ebon Labs isn't officially connected to either of them, I'm just a fan.
 
 ### 👀 Can I try them?
 
-Nightboot and Kerric, yes! Grab [Nightboot here](https://ebonlabs.github.io/nightboot/) and [Kerric here](https://ebonlabs.github.io/kerric/). You need a Mac with macOS 14 or later, and after that they keep themselves up to date. macOS will grumble the first time you open them, but their pages show you how to get past that.
+Yes! Grab [Nightboot here](https://ebonlabs.github.io/nightboot/), [Kerric here](https://ebonlabs.github.io/kerric/) and [Torbin here](https://ebonlabs.github.io/torbin/). You need a Mac with macOS 14 or later, and after that they keep themselves up to date. macOS will grumble the first time you open them, but their pages show you how to get past that.
 
-They're both still in beta, so if something breaks or looks odd, let me know about [Nightboot](https://github.com/EbonLabs/nightboot/issues) or [Kerric](https://github.com/EbonLabs/kerric/issues). It really does help.
-
-Torbin's first beta is nearly ready, and you can click about in a [pretend one](https://ebonlabs.github.io/torbin/) while you wait.
+They're all still in beta, so if something breaks or looks odd, let me know about [Nightboot](https://github.com/EbonLabs/nightboot/issues), [Kerric](https://github.com/EbonLabs/kerric/issues) or [Torbin](https://github.com/EbonLabs/torbin/issues). It really does help.
 
 ### ☕ Fancy buying me a coffee?
 
