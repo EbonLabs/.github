@@ -45,7 +45,7 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <p>📦 <b>Find leftovers</b> from apps you've deleted.</p>
 <p>↩️ <b>Change your mind.</b> It all goes to the Trash first, so you can put it back.</p>
 <p>🔭 <b>Planned for the future:</b> duplicates, uninstalling apps, and a map of your whole disk.</p>
-<p>✏️ <b>Still on the drawing board, no download yet</b></p>
+<p>🛠️ <b>The first beta is nearly ready</b></p>
 <p><a href="https://ebonlabs.github.io/torbin/"><b>Have a play with a pretend one</b></a></p>
 </td>
 </tr>
@@ -67,7 +67,7 @@ Nightboot and Kerric, yes! Grab [Nightboot here](https://ebonlabs.github.io/nigh
 
 They're both still in beta, so if something breaks or looks odd, let me know about [Nightboot](https://github.com/EbonLabs/nightboot/issues) or [Kerric](https://github.com/EbonLabs/kerric/issues). It really does help.
 
-Torbin isn't ready yet, but you can click about in a [pretend one](https://ebonlabs.github.io/torbin/) while you wait.
+Torbin's first beta is nearly ready, and you can click about in a [pretend one](https://ebonlabs.github.io/torbin/) while you wait.
 
 ### ☕ Fancy buying me a coffee?
 
