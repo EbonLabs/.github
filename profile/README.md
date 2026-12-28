@@ -19,7 +19,7 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <p>Pretty much every operating system you might need, on one USB drive. Pick what you want, plug it in, done.</p>
 <p>There's network boot in there too, so you can install Windows or Linux on a PC without a USB drive at all. Handy for homelabs, businesses and schools.</p>
 <p>🚀 <b>Beta out now for the Mac, free while in beta</b></p>
-<p>🪟 <b>Windows version in very early development,</b> nothing to download yet</p>
+<p>🪟 <b>Windows version in very early development,</b> nothing to download yet. The Mac app is written in Swift, and the Windows one will be in Rust.</p>
 <p><a href="https://ebonlabs.github.io/nightboot/"><b>Have a look and download it</b></a></p>
 </td>
 <td width="50%" align="center" valign="top">
