@@ -42,10 +42,11 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <h3>Torbin</h3>
 <p>Where did all your space go? An honest cleaner for your Mac.</p>
 <p>📊 <b>See what's big,</b> and bin what you don't want.</p>
+<p>👯 <b>Find duplicates,</b> and always keep one.</p>
 <p>🧹 <b>Tidy a folder.</b> Yes, that one.</p>
 <p>📦 <b>Uninstall apps,</b> and find what old ones left behind.</p>
 <p>↩️ <b>Change your mind.</b> It all goes to the Trash first, so you can put it back.</p>
-<p>🔭 <b>Planned for the future:</b> duplicates, big files your Mac can make again, and a map of your whole disk.</p>
+<p>🔭 <b>Planned for the future:</b> big files your Mac can make again, and a map of your whole disk.</p>
 <p>🚀 <b>Beta out now for the Mac, free while in beta</b></p>
 <p><a href="https://ebonlabs.github.io/torbin/"><b>Have a look and download it</b></a></p>
 </td>
