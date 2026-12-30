@@ -47,7 +47,6 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <p>🧹 <b>Tidy a folder.</b> Yes, that one.</p>
 <p>📦 <b>Uninstall apps,</b> and find what old ones left behind.</p>
 <p>↩️ <b>Change your mind.</b> It all goes to the Trash first, so you can put it back.</p>
-<p>🔭 <b>Planned for the future:</b> a map of your whole disk.</p>
 <p>🚀 <b>Beta out now for the Mac, free while in beta</b></p>
 <p><a href="https://ebonlabs.github.io/torbin/"><b>Have a look and download it</b></a></p>
 </td>
