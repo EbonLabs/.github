@@ -41,7 +41,8 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <img src="art/torbin.svg" width="96" alt="Torbin icon">
 <h3>Torbin</h3>
 <p>Where did all your space go? An honest cleaner for your Mac.</p>
-<p>📊 <b>See what's big,</b> and bin what you don't want.</p>
+<p>📊 <b>See what's big,</b> and where the rest went.</p>
+<p>🕸️ <b>Spot what you've forgotten,</b> and bin what you don't want.</p>
 <p>👯 <b>Find duplicates,</b> and always keep one.</p>
 <p>🌱 <b>Clear what regrows,</b> such as Xcode's build files.</p>
 <p>🧹 <b>Tidy a folder.</b> Yes, that one.</p>
