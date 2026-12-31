@@ -28,6 +28,7 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <h3>Kerric</h3>
 <p>The everyday one. A simple helper for whatever your USB stick needs next.</p>
 <p>💿 <b>Write an image:</b> Windows, Linux or whatever you've downloaded, all read back to check. It can fetch popular ones for you too.</p>
+<p>🍓 <b>Run a system from it</b> on a Raspberry Pi or a mini PC, with your Wi-Fi filled in.</p>
 <p>📺 <b>Get it ready</b> for your TV, car, console or another computer.</p>
 <p>🪄 <b>Make it normal again</b> when an installer has left it looking tiny or broken.</p>
 <p>⏏️ <b>Eject it,</b> and see which app is in the way.</p>
