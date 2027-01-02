@@ -1,6 +1,6 @@
-<p align="center"><a href="https://ebonlabs.github.io/"><img src="art/banner.svg" width="100%" alt="Ebon Labs. Small tools for the annoying computer jobs"></a></p>
+<p align="center"><a href="https://ebonlabs.com/"><img src="art/banner.svg" width="100%" alt="Ebon Labs. Small tools for the annoying computer jobs"></a></p>
 
-<p align="center"><a href="https://ebonlabs.github.io/"><b>Visit the website</b></a> and see if you can plug a USB stick in the right way round first time.</p>
+<p align="center"><a href="https://ebonlabs.com/"><b>Visit the website</b></a> and see if you can plug a USB stick in the right way round first time.</p>
 
 ### 👋 Hey, I'm Haz
 
@@ -20,7 +20,7 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <p>There's network boot in there too, so you can install Windows or Linux on a PC without a USB drive at all. Handy for homelabs, businesses and schools.</p>
 <p>🚀 <b>Beta out now for the Mac, free while in beta</b></p>
 <p>🪟 <b>Windows version in very early development,</b> nothing to download yet. The Mac app is written in Swift, and the Windows one will be in Rust.</p>
-<p><a href="https://ebonlabs.github.io/nightboot/"><b>Have a look and download it</b></a></p>
+<p><a href="https://ebonlabs.com/nightboot/"><b>Have a look and download it</b></a></p>
 </td>
 <td width="50%" align="center" valign="top">
 <br>
@@ -33,7 +33,7 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <p>🪄 <b>Make it normal again</b> when an installer has left it looking tiny or broken.</p>
 <p>⏏️ <b>Eject it,</b> and see which app is in the way.</p>
 <p>🚀 <b>Beta out now for the Mac, free</b></p>
-<p><a href="https://ebonlabs.github.io/kerric/"><b>Have a look and download it</b></a></p>
+<p><a href="https://ebonlabs.com/kerric/"><b>Have a look and download it</b></a></p>
 </td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@ It began because a lot of the good tools for this never made it to the Mac, and 
 <p>☁️ <b>Keep files in the cloud only,</b> and get the space back.</p>
 <p>↩️ <b>Change your mind.</b> It all goes to the Trash first, so you can put it back.</p>
 <p>🚀 <b>Beta out now for the Mac, free while in beta</b></p>
-<p><a href="https://ebonlabs.github.io/torbin/"><b>Have a look and download it</b></a></p>
+<p><a href="https://ebonlabs.com/torbin/"><b>Have a look and download it</b></a></p>
 </td>
 </tr>
 </table>
@@ -70,7 +70,7 @@ Ebon Labs isn't officially connected to either of them, I'm just a fan.
 
 ### 👀 Can I try them?
 
-Yes! Grab [Nightboot here](https://ebonlabs.github.io/nightboot/), [Kerric here](https://ebonlabs.github.io/kerric/) and [Torbin here](https://ebonlabs.github.io/torbin/). You need a Mac with macOS 14 or later, and after that they keep themselves up to date. macOS will grumble the first time you open them, but their pages show you how to get past that.
+Yes! Grab [Nightboot here](https://ebonlabs.com/nightboot/), [Kerric here](https://ebonlabs.com/kerric/) and [Torbin here](https://ebonlabs.com/torbin/). You need a Mac with macOS 14 or later, and after that they keep themselves up to date. macOS will grumble the first time you open them, but their pages show you how to get past that.
 
 They're all still in beta, so if something breaks or looks odd, let me know about [Nightboot](https://github.com/EbonLabs/nightboot/issues), [Kerric](https://github.com/EbonLabs/kerric/issues) or [Torbin](https://github.com/EbonLabs/torbin/issues). It really does help.
 
